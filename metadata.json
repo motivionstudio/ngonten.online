@@ -1,0 +1,6 @@
+{
+  "name": "NGONTEN ONLINE",
+  "description": "Landing page profesional untuk NGONTEN ONLINE - Komunitas independen tempat belajar dan berbagi pengalaman membuat konten bersama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
